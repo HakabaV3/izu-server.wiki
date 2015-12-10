@@ -4,17 +4,17 @@
 
 #### Entry Point
 
-- http://izu.hakaba.xyz/api/v1/
+- `http://izu.hakaba.xyz/api/v1/`
 
 #### How to handle token
 
 ##### when Request
 
-Add token as value to HTTP Header for X-Session-Token
+- Add token as value to HTTP Header for X-Session-Token
 
 ##### when Response
 
-token is included in response body
+- token is included in response body
 
 #### Response Format
 
