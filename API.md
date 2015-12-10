@@ -18,7 +18,11 @@
 
 #### Response Format
 
-##### on success
+- json (or protocol buffers)
+
+##### JSON
+
+###### `on success`
 
 ```
 {
@@ -34,7 +38,7 @@
 }
 ```
 
-##### on error
+###### `on error`
 
 ```
 {
