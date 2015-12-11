@@ -5,8 +5,8 @@
 - GET /user
 - GET /user/:name
 - POST /user
-- PATCH /user/:name
-- DELETE /user/:name
+- PATCH /user/:name (private)
+- DELETE /user/:name (private)
 
 ## GET /user
 
