@@ -84,7 +84,7 @@
 - `json`
     - `Content-Disposition: form-data`
     - `name="detail"`
-    - `filename="detail.jpg"`
+    - `filename="detail.json"`
     - `"Content-Type: application/json"`
 
 ```
