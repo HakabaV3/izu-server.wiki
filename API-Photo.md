@@ -89,12 +89,10 @@
 
 ```
 {
-    "detail": {
-        "description": "男4人、恋人岬",
-        "latitude": 32.12345,
-        "longitude": 123.12345,
-        "date": 1234567890
-    }
+    "description": "男4人、恋人岬",
+    "latitude": 32.12345,
+    "longitude": 123.12345,
+    "date": 1234567890
 }
 ```
 
