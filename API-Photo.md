@@ -79,7 +79,7 @@
 
 - body
 
-`Content-Type` must be `*multipart/form-data`*`
+`Content-Type` must be `multipart/form-data`
 
 - `json`
     - `Content-Disposition: form-data`
