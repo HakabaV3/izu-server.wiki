@@ -81,9 +81,11 @@
 
 `Content-Type` must be `*multipart/form-data`*`
 
-`json`
-
-file name must include extension like detail.json
+- `json`
+    - `Content-Disposition: form-data`
+    - `name="detail"`
+    - `filename="detail.jpg"`
+    - `"Content-Type: application/json"`
 
 ```
 {
@@ -96,9 +98,11 @@ file name must include extension like detail.json
 }
 ```
 
-`image`
-
-file name must include extension like image.jpg
+- `image`
+    - `Content-Disposition: form-data`
+    - `name="photo"`
+    - `filename="image.jpg"`
+    - `"Content-Type: image/jpg"`
 
 ```
  00x0 10x0 02xx 0001
