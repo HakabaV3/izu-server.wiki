@@ -1,5 +1,5 @@
 # User
-## Property
+## Fields
 | name | type | nullable | description |
 |---|---|---|---|
 | id | string | false | unique id |
