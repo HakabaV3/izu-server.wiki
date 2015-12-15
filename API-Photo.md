@@ -27,8 +27,8 @@
                 "longitude": 123.12345,
                 "date": 1234567890,
                 "description": "男4人、恋人岬",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
                 "url": "http://izu.hakaba.xyz/enwoa483053u5"
             },
             {
@@ -40,8 +40,8 @@
                 "longitude": 123.12345,
                 "date": 1234567890,
                 "description": "男4人、恋人岬",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
                 "url": "http://izu.hakaba.xyz/enwoa483053u5"
             },
             ...
@@ -54,8 +54,8 @@
                 "longitude": 123.12345,
                 "date": 1234567890,
                 "description": "男4人、恋人岬",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
                 "url": "http://izu.hakaba.xyz/enwoa483053u5"
             }
         ]
@@ -127,8 +127,8 @@
             "longitude": 123.12345,
             "date": 1234567890,
             "description": "男4人、恋人岬",
-            "created": "2015-10-10",
-            "updated": "2015-10-10",
+            "created": 1234567890,
+            "updated": 1234567890,
             "url": "http://izu.hakaba.xyz/enwoa483053u5"
         }
     }
@@ -177,8 +177,8 @@
             "longitude": 123.12345,
             "date": 1234567890,
             "description": "男4人、恋人岬",
-            "created": "2015-10-10",
-            "updated": "2015-10-10",
+            "created": 1234567890,
+            "updated": 1234567890,
             "url": "http://izu.hakaba.xyz/enwoa483053u5"
         }
     }
