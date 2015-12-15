@@ -22,21 +22,21 @@
             {
                 "id": "dslfn309ru2093",
                 "name": "kikurage",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             },
             {
                 "id": "dslfn309ru2093",
                 "name": "kikurage",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             },
             ...
             {
                 "id": "dslfn309ru2093",
                 "name": "kikurage",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             }
         ]
     }
@@ -56,8 +56,8 @@
         "user": {
             "id": "dslfn309ru2093",
             "name": "kikurage",
-            "created": "2015-10-10",
-            "updated": "2015-10-10"
+            "created": 1234567890,
+            "updated": 1234567890,
         }
     }
 }
@@ -87,8 +87,9 @@
         "user": {
             "id": "dslfn309ru2093",
             "name": "kikurage",
-            "created": "2015-10-10",
-            "updated": "2015-10-10"
+            "created": 1234567890,
+            "updated": 1234567890,
+            "token": "dafiaowjf9323"
         }
     }
 }
@@ -128,8 +129,8 @@
         "user": {
             "id": "dslfn309ru2093",
             "name": "updated_kikurage",
-            "created": "2015-10-10",
-            "updated": "2015-10-10"
+            "created": 1234567890,
+            "updated": 1234567890,
         }
     }
 }
