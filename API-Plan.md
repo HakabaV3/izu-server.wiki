@@ -24,16 +24,16 @@
                 "title": "伊豆",
                 "owner": "kikurage",
                 "userId": "dnafirgoanrugn",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             },
             {
                 "id": "dslfn309ru2093",
                 "title": "伊豆",
                 "owner": "jinssk",
                 "userId": "dnafirgoanrugn",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             },
             ...
             {
@@ -41,8 +41,8 @@
                 "title": "伊豆",
                 "owner": "dooor",
                 "userId": "dnafirgoanrugn",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             }
         ]
     }
@@ -65,16 +65,16 @@
                 "title": "伊豆",
                 "owner": "kikurage",
                 "userId": "dnafirgoanrugn",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             },
             {
                 "id": "dslfn309ru2093",
                 "title": "伊豆",
                 "owner": "kikurage",
                 "userId": "dnafirgoanrugn",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             },
             ...
             {
@@ -82,8 +82,8 @@
                 "title": "伊豆",
                 "owner": "kikurage",
                 "userId": "dnafirgoanrugn",
-                "created": "2015-10-10",
-                "updated": "2015-10-10",
+                "created": 1234567890,
+                "updated": 1234567890,
             }
         ]
     }
@@ -123,8 +123,8 @@
             "title": "伊豆",
             "owner": "kikurage",
             "userId": "dnafirgoanrugn",
-            "created": "2015-10-10",
-            "updated": "2015-10-10",
+            "created": 1234567890,
+            "updated": 1234567890,
         }
     }
 }
@@ -163,8 +163,8 @@
             "title": "Updated 伊豆",
             "owner": "kikurage",
             "userId": "dnafirgoanrugn",
-            "created": "2015-10-10",
-            "updated": "2015-10-10",
+            "created": 1234567890,
+            "updated": 1234567890,
         }
     }
 }
