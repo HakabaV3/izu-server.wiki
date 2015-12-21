@@ -45,7 +45,7 @@
     "status": 400 // HTTP Status Code
     "result": {
         "error": {
-            // description about occurred error
+            "message": "INVALID_PARAMETER" // description about occurred error
         }
     }
 }
